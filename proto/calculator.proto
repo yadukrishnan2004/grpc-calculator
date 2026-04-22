@@ -10,10 +10,10 @@ service CalculatorService{
 }
 
 message CalRequest{
-    int32 a=1;
-    int32 b=2;
+    int32 A=1;
+    int32 B=2;
 }
 
 message CalResponce{
-    int32 result=1;
+    int32 Result=1;
 }
