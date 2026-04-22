@@ -1,0 +1,19 @@
+syntax="proto3";
+
+package calculator;
+
+option go_package="/proto";
+
+service CalculatorService{
+    rpc Add(CalRequest) returns (CalResponce);
+    rpc Sub(CalRequest) returns (CalResponce);
+}
+
+message CalRequest{
+    int32 a=1;
+    int32 b=2;
+}
+
+message CalResponce{
+    int32 result=1;
+}
